@@ -7,7 +7,7 @@ Bank Marketing Campaign Analysis: Identifying High-Response Customer Segments us
 
 
 
-Project Overview
+Project Overview:
 
 
 
@@ -25,7 +25,7 @@ The goal is to improve campaign effectiveness by understanding customer behavior
 
 
 
-Problem Statement
+Problem Statement:
 
 
 
@@ -45,7 +45,7 @@ This project aims to analyze customer data and identify high-response segments t
 
 
 
-Objective
+Objective:
 
 
 
@@ -63,7 +63,7 @@ Objective
 
 
 
-Tools \& Techniques Used
+Tools \& Techniques Used:
 
 
 
@@ -89,7 +89,7 @@ Tools \& Techniques Used
 
 
 
-Dataset Information
+Dataset Information:
 
 
 
@@ -124,7 +124,7 @@ The dataset includes the following features:
 
 
 
- Data Analysis \& Insights
+ Data Analysis \& Insights:
 
 
 
@@ -137,7 +137,7 @@ The dataset includes the following features:
 
 
 
-\*\*Insight:\*\*
+Insight:
 
 The management segment generates the highest number of positive responses, indicating strong contribution in terms of volume.
 
@@ -161,7 +161,7 @@ Age Group vs Response
 
 
 
-\*\*Insight:\*\*
+Insight:
 
 Age groups 3, 4, and 5 generate the highest number of responses, indicating strong contribution in terms of volume.
 
@@ -183,7 +183,7 @@ Education vs Response
 
 
 
-\*\*Insight:\*\*
+Insight:
 
 Customers with secondary education contribute the highest number of responses, indicating strong performance in terms of volume.
 
@@ -207,7 +207,7 @@ Contact Type vs Response
 
 
 
-\*\*Insight:\*\*
+Insight:
 
 Customers contacted through cellular channels generate the highest number of responses and also show better response efficiency, making it the most effective contact method.
 
@@ -226,7 +226,7 @@ Month vs Response
 
 
 
-\*\*Insight:\*\*
+Insight:
 
 Months like May, July, and August generate the highest number of responses, indicating strong campaign reach.
 
@@ -251,7 +251,7 @@ Previous Outcome vs Response
 
 
 
-\*\*Insight:\*\*
+Insight:
 
 Customers with a successful previous campaign outcome show significantly higher response rates, making them the most valuable target segment.
 
@@ -261,7 +261,7 @@ In contrast, customers with unknown or failed previous outcomes exhibit lower re
 
 
 
-Key Findings
+Key Findings:
 
 
 
@@ -285,7 +285,7 @@ Key Findings
 
 
 
-Business Recommendations
+Business Recommendations:
 
 
 
@@ -307,7 +307,7 @@ Business Recommendations
 
 
 
-Project Files
+Project Files:
 
 
 
@@ -323,7 +323,7 @@ Project Files
 
 
 
-Skills Demonstrated
+Skills Demonstrated:
 
 
 
@@ -345,7 +345,7 @@ Skills Demonstrated
 
 
 
-Conclusion
+Conclusion:
 
 
 
