@@ -1,20 +1,14 @@
-<<<<<<< HEAD
-\# Bank Marketing Campaign Analysis: Identifying High-Response Customer Segments using Excel
-=======
- 📊 Bank Marketing Campaign Analysis: Identifying High-Response Customer Segments using Excel
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+Bank Marketing Campaign Analysis: Identifying High-Response Customer Segments using Excel
 
 
 
 
 
 
-<<<<<<< HEAD
-\## Project Overview:
-=======
 
- 📌 Project Overview
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+Project Overview
+
 
 
 
@@ -29,12 +23,10 @@ The goal is to improve campaign effectiveness by understanding customer behavior
 
 
 
-<<<<<<< HEAD
-\## Problem Statement:
-=======
 
-❗ Problem Statement
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+Problem Statement
+
 
 
 
@@ -51,12 +43,10 @@ This project aims to analyze customer data and identify high-response segments t
 
 
 
-<<<<<<< HEAD
-\## Objective:
-=======
 
- 🎯 Objective
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+Objective
+
 
 
 
@@ -71,12 +61,10 @@ This project aims to analyze customer data and identify high-response segments t
 
 
 
-<<<<<<< HEAD
-\## Tools \& Techniques Used:
-=======
 
- 🛠 Tools \& Techniques Used
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+Tools \& Techniques Used
+
 
 
 
@@ -99,12 +87,10 @@ This project aims to analyze customer data and identify high-response segments t
 
 
 
-<<<<<<< HEAD
-\## Dataset Information
-=======
 
- 📂 Dataset Information
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+Dataset Information
+
 
 
 
@@ -133,20 +119,17 @@ The dataset includes the following features:
 
 
 
-<<<<<<< HEAD
-\## Data Analysis \& Insights
 
 
 
-\### Job vs Response
-=======
-
- 📊 Data Analysis \& Insights
 
 
+ Data Analysis \& Insights
 
- 📌 Job vs Response
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+
+ Job vs Response
+
 
 
 
@@ -167,12 +150,10 @@ In contrast, segments like blue-collar have high customer volume but relatively 
 
 
 
-<<<<<<< HEAD
-\### Age Group vs Response
-=======
 
- 📌 Age Group vs Response
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+Age Group vs Response
+
 
 
 
@@ -191,12 +172,10 @@ However, higher age groups (7, 8, and 9) show better response efficiency, sugges
 
 
 
-<<<<<<< HEAD
-\### Education vs Response
-=======
 
- 📌 Education vs Response
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+Education vs Response
+
 
 
 
@@ -217,12 +196,10 @@ In contrast, primary and unknown education segments exhibit lower response rates
 
 
 
-<<<<<<< HEAD
-\### Contact Type vs Response
-=======
 
- 📌 Contact Type vs Response
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+Contact Type vs Response
+
 
 
 
@@ -240,13 +217,8 @@ In contrast, the unknown contact category shows significantly lower response rat
 
 
 
+Month vs Response
 
-<<<<<<< HEAD
-\### Month vs Response
-=======
-
- 📌 Month vs Response
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
 
 
 
@@ -267,12 +239,11 @@ This highlights the importance of campaign timing.
 
 
 
-<<<<<<< HEAD
-\### Previous Outcome vs Response
-=======
 
- 📌 Previous Outcome vs Response
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+
+Previous Outcome vs Response
+
 
 
 
@@ -290,13 +261,8 @@ In contrast, customers with unknown or failed previous outcomes exhibit lower re
 
 
 
+Key Findings
 
-<<<<<<< HEAD
-\## Key Findings
-=======
-
- ✅ Key Findings
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
 
 
 
@@ -317,12 +283,10 @@ In contrast, customers with unknown or failed previous outcomes exhibit lower re
 
 
 
-<<<<<<< HEAD
-\## Business Recommendations
-=======
 
- 🚀 Business Recommendations
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+Business Recommendations
+
 
 
 
@@ -341,12 +305,10 @@ In contrast, customers with unknown or failed previous outcomes exhibit lower re
 
 
 
-<<<<<<< HEAD
-\## Project Files:
-=======
 
- 📁 Project Files
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+Project Files
+
 
 
 
@@ -359,12 +321,10 @@ In contrast, customers with unknown or failed previous outcomes exhibit lower re
 
 
 
-<<<<<<< HEAD
-\## Skills Demonstrated
-=======
 
- 💡 Skills Demonstrated
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+Skills Demonstrated
+
 
 
 
@@ -383,12 +343,10 @@ In contrast, customers with unknown or failed previous outcomes exhibit lower re
 
 
 
-<<<<<<< HEAD
-\## Conclusion
-=======
 
- 📌 Conclusion
->>>>>>> e926f74e1a3f097e55345d7b7a3eed3651f6f0a0
+
+Conclusion
+
 
 
 
