@@ -1,4 +1,4 @@
-Bank Marketing Campaign Analysis: Identifying High-Response Customer Segments using Excel
+# Bank Marketing Campaign Analysis: Identifying High-Response Customer Segments using Excel
 
 
 
@@ -7,7 +7,7 @@ Bank Marketing Campaign Analysis: Identifying High-Response Customer Segments us
 
 
 
-Project Overview:
+## Project Overview:
 
 
 
@@ -25,7 +25,7 @@ The goal is to improve campaign effectiveness by understanding customer behavior
 
 
 
-Problem Statement:
+## Problem Statement:
 
 
 
@@ -45,7 +45,7 @@ This project aims to analyze customer data and identify high-response segments t
 
 
 
-Objective:
+## Objective:
 
 
 
