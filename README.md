@@ -63,7 +63,7 @@ This project aims to analyze customer data and identify high-response segments t
 
 
 
-Tools \& Techniques Used:
+## Tools & Techniques Used:
 
 
 
@@ -89,7 +89,7 @@ Tools \& Techniques Used:
 
 
 
-Dataset Information:
+## Dataset Information:
 
 
 
@@ -98,7 +98,7 @@ The dataset includes the following features:
 
 
 
-* Age \& Age Group
+* Age & Age Group
 
 * Job
 
@@ -124,7 +124,7 @@ The dataset includes the following features:
 
 
 
- Data Analysis \& Insights:
+## Data Analysis & Insights:
 
 
 
@@ -133,7 +133,7 @@ The dataset includes the following features:
 
 
 
-!\[Job vs Response](job\_response\_chart.png)
+![Job vs Response](job_response_chart.png)
 
 
 
