@@ -128,7 +128,7 @@ The dataset includes the following features:
 
 
 
- Job vs Response
+### Job vs Response
 
 
 
@@ -137,7 +137,7 @@ The dataset includes the following features:
 
 
 
-Insight:
+**Insight:**
 
 The management segment generates the highest number of positive responses, indicating strong contribution in terms of volume.
 
@@ -152,16 +152,16 @@ In contrast, segments like blue-collar have high customer volume but relatively 
 
 
 
-Age Group vs Response
+### Age Group vs Response
 
 
 
 
-!\[Age Group vs Response](age\_group\_response\_chart.png)
+![Age Group vs Response](age_group_response_chart.png)
 
 
 
-Insight:
+**Insight:**
 
 Age groups 3, 4, and 5 generate the highest number of responses, indicating strong contribution in terms of volume.
 
@@ -174,16 +174,16 @@ However, higher age groups (7, 8, and 9) show better response efficiency, sugges
 
 
 
-Education vs Response
+### Education vs Response
 
 
 
 
-!\[Education vs Response](education\_response\_chart.png)
+![Education vs Response](education_response_chart.png)
 
 
 
-Insight:
+**Insight:**
 
 Customers with secondary education contribute the highest number of responses, indicating strong performance in terms of volume.
 
@@ -198,16 +198,16 @@ In contrast, primary and unknown education segments exhibit lower response rates
 
 
 
-Contact Type vs Response
+### Contact Type vs Response
 
 
 
 
-!\[Contact Type vs Response](contact\_type\_response\_chart.png)
+![Contact Type vs Response](contact_type_response_chart.png)
 
 
 
-Insight:
+**Insight:**
 
 Customers contacted through cellular channels generate the highest number of responses and also show better response efficiency, making it the most effective contact method.
 
@@ -217,16 +217,16 @@ In contrast, the unknown contact category shows significantly lower response rat
 
 
 
-Month vs Response
+### Month vs Response
 
 
 
 
-!\[Month vs Response](month\_response\_chart.png)
+![Month vs Response](month_response_chart.png)
 
 
 
-Insight:
+**Insight:**
 
 Months like May, July, and August generate the highest number of responses, indicating strong campaign reach.
 
@@ -242,16 +242,16 @@ This highlights the importance of campaign timing.
 
 
 
-Previous Outcome vs Response
+### Previous Outcome vs Response
 
 
 
 
-!\[Previous Outcome vs Response](previous\_outcome\_response\_chart.png)
+![Previous Outcome vs Response](previous_outcome_response_chart.png)
 
 
 
-Insight:
+**Insight:**
 
 Customers with a successful previous campaign outcome show significantly higher response rates, making them the most valuable target segment.
 
@@ -261,7 +261,7 @@ In contrast, customers with unknown or failed previous outcomes exhibit lower re
 
 
 
-Key Findings:
+## Key Findings:
 
 
 
@@ -285,7 +285,7 @@ Key Findings:
 
 
 
-Business Recommendations:
+## Business Recommendations:
 
 
 
@@ -307,7 +307,7 @@ Business Recommendations:
 
 
 
-Project Files:
+## Project Files:
 
 
 
@@ -323,7 +323,7 @@ Project Files:
 
 
 
-Skills Demonstrated:
+## Skills Demonstrated:
 
 
 
@@ -345,7 +345,7 @@ Skills Demonstrated:
 
 
 
-Conclusion:
+## Conclusion:
 
 
 
